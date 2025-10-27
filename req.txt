@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+python-jose
+sqlalchemy
+pymysql
+python-dotenv
